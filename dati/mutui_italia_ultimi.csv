@@ -1,0 +1,10 @@
+serie,area,voce,periodo_tasso,misura,periodo,valore
+MIR.M.IT.B.A2C.A.B.A.2250.EUR.N,Italia,mutui casa nuove operazioni,totale,nuove erogazioni (milioni di euro),2026-10,6323
+MIR.M.IT.B.A2C.A.C.A.2250.EUR.N,Italia,mutui casa nuove operazioni,totale,TAEG (%),2026-10,4.16
+MIR.M.IT.B.A2C.A.R.A.2250.EUR.N,Italia,mutui casa nuove operazioni,totale,tasso annuo (%),2026-10,3.7
+MIR.M.IT.B.A2C.AM.R.A.2250.EUR.N,Italia,mutui casa nuove operazioni,costo complessivo (tutte le durate),tasso annuo (%),2026-10,3.72
+MIR.M.IT.B.A2C.F.R.A.2250.EUR.N,Italia,mutui casa nuove operazioni,variabile o fisso fino a 1 anno,tasso annuo (%),2026-10,3.48
+MIR.M.IT.B.A2C.I.R.A.2250.EUR.N,Italia,mutui casa nuove operazioni,fisso da 1 a 5 anni,tasso annuo (%),2026-10,3.81
+MIR.M.IT.B.A2C.K.R.A.2250.EUR.N,Italia,mutui casa nuove operazioni,fisso da 5 a 10 anni,tasso annuo (%),2026-10,3.76
+MIR.M.IT.B.A2C.O.R.A.2250.EUR.N,Italia,mutui casa nuove operazioni,fisso oltre 10 anni,tasso annuo (%),2026-10,4
+MIR.M.IT.B.A2C.P.R.A.2250.EUR.N,Italia,mutui casa nuove operazioni,fisso oltre 1 anno,tasso annuo (%),2026-10,3.75
