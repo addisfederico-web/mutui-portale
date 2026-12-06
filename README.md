@@ -1,4 +1,4 @@
-# mutui-portale-immobiliare
+# mutui-portale
 
 Tassi e importi dei mutui per l'acquisto di abitazioni in Italia e nell'area euro, Euribor ed €STR.
 
